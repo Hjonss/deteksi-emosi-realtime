@@ -21,10 +21,12 @@ Frontend: HTML5, CSS3, JavaScript (Native Canvas API).
 Computer Vision: OpenCV, NumPy.
 Protocol: WebSockets.
 
+
 📂 Project Structure
 
-├── best.pt                # Trained YOLOv11 Model weights
+├── best.pt                # Trained YOLOv11 Model weights (Output)
 ├── main.py                # FastAPI Backend Application
+├── training.ipynb         # Model Training file
 ├── requirements.txt       # Python Dependencies
 ├── .gitignore             # Git ignore rules
 └── templates/
@@ -34,4 +36,4 @@ Protocol: WebSockets.
 How to Run
 1. Start the FastAPI server: "python -m uvicorn main:app --reload"
 2. Open your browser (Chrome/Edge recommended) and navigate to http://127.0.0.1:8000
-3. Allow camera permissions when prompted.
+3. Allow camera permissions.
