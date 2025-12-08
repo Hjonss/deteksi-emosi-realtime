@@ -1,6 +1,12 @@
 🎭 Real-Time Emotion Detection (YOLOv11 + FastAPI)
 A high-performance, real-time facial emotion detection web application. This project leverages the power of YOLOv11 for object detection and FastAPI with WebSockets for low-latency video streaming.
 
+## 📂 Dataset
+This project was trained using the **Human Face Emotions** dataset from Roboflow. Due to repository size limitations, the raw data is not included here.
+* **Source:** [Human Face Emotions on Roboflow Universe](https://universe.roboflow.com/emotions-dectection/human-face-emotions)
+* **Format:** YOLOv11
+* **Classes:** `anger`, `contempt`, `disgust`, `fear`, `happy`, `neutral`, `sad`, `surprise`
+
 🚀 Key Features
 Real-Time Detection: Detects facial emotions instantly via webcam.
 High Performance: Uses WebSockets for full-duplex communication, eliminating HTTP overhead.
